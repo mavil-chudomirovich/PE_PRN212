@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\SourcePE\\PE_PRN212_SP25_234599\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9C8C8D-B953-4535-A66C-6E242F21E89A}|DAL\\DAL.csproj|d:\\education\\fpt_education\\fptcn5\\prn212\\sourcepe\\pe_prn212_sp25_234599\\dal\\models\\researcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9C8C8D-B953-4535-A66C-6E242F21E89A}|DAL\\DAL.csproj|solutionrelative:dal\\models\\researcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF5B0161-7519-47E2-AD3C-C9023F029D40}|BAL\\BAL.csproj|d:\\education\\fpt_education\\fptcn5\\prn212\\sourcepe\\pe_prn212_sp25_234599\\bal\\services\\useraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF5B0161-7519-47E2-AD3C-C9023F029D40}|BAL\\BAL.csproj|solutionrelative:bal\\services\\useraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF5B0161-7519-47E2-AD3C-C9023F029D40}|BAL\\BAL.csproj|d:\\education\\fpt_education\\fptcn5\\prn212\\sourcepe\\pe_prn212_sp25_234599\\bal\\services\\researchprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF5B0161-7519-47E2-AD3C-C9023F029D40}|BAL\\BAL.csproj|solutionrelative:bal\\services\\researchprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{26341fe2-71dd-46fd-bb1b-2e51a92a0d64}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Researcher.cs",
+              "DocumentMoniker": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\SourcePE\\PE_PRN212_SP25_234599\\DAL\\Models\\Researcher.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Researcher.cs",
+              "ToolTip": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\SourcePE\\PE_PRN212_SP25_234599\\DAL\\Models\\Researcher.cs",
+              "RelativeToolTip": "DAL\\Models\\Researcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T14:48:23.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserAccountService.cs",
+              "DocumentMoniker": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\SourcePE\\PE_PRN212_SP25_234599\\BAL\\Services\\UserAccountService.cs",
+              "RelativeDocumentMoniker": "BAL\\Services\\UserAccountService.cs",
+              "ToolTip": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\SourcePE\\PE_PRN212_SP25_234599\\BAL\\Services\\UserAccountService.cs",
+              "RelativeToolTip": "BAL\\Services\\UserAccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T14:48:20.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResearchProjectService.cs",
+              "DocumentMoniker": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\SourcePE\\PE_PRN212_SP25_234599\\BAL\\Services\\ResearchProjectService.cs",
+              "RelativeDocumentMoniker": "BAL\\Services\\ResearchProjectService.cs",
+              "ToolTip": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\SourcePE\\PE_PRN212_SP25_234599\\BAL\\Services\\ResearchProjectService.cs",
+              "RelativeToolTip": "BAL\\Services\\ResearchProjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T14:48:14.291Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

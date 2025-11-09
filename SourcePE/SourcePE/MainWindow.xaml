@@ -1,0 +1,119 @@
+﻿<Window x:Class="SourcePE.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SourcePE"
+        mc:Ignorable="d"
+        Loaded="Window_Loaded"
+        Title="MainWindow" Height="450" Width="800">
+
+
+    <Window.Resources>
+        <Style TargetType="Label">
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="Foreground" Value="#FF1E3A8A" />
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="Height" Value="16" />
+            <Setter Property="Background" Value="#FFF0F9FF" />
+        </Style>
+        <Style TargetType="Button">
+            <Setter Property="Padding" Value="5" />
+            <Setter Property="Background" Value="#FF06B6D4" />
+            <Setter Property="Foreground" Value="White" />
+        </Style>
+    </Window.Resources>
+
+    <StackPanel>
+
+        <!-- Search -->
+        <StackPanel Orientation="Horizontal">
+            <TextBox x:Name="TxtSearch" Width="200" />
+            <Button x:Name="BtnSearch" Content="Search"/>
+        </StackPanel>
+
+        <!-- DataGrid -->
+        <DataGrid x:Name="dgMockTest"
+              AutoGenerateColumns="False"
+              CanUserAddRows="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Test Id" Width="80" Binding="{Binding TestId}" />
+                <DataGridTextColumn Header="Test Title" Width="100" Binding="{Binding TestTitle}" />
+                <DataGridTextColumn Header="Skill Area" Width="100" Binding="{Binding SkillArea}" />
+                <DataGridTextColumn Header="Start Time" Width="100" Binding="{Binding StartTime}" />
+                <DataGridTextColumn Header="End Time" Width="100" Binding="{Binding EndTime}" />
+                <DataGridTextColumn Header="Score" Width="100" Binding="{Binding Score}" />
+                <DataGridTextColumn Header="Candidate" Width="250" Binding="{Binding Candidate.FullName}" />
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Form Fields -->
+        <StackPanel Orientation="Horizontal">
+            <Label Content="Text" />
+            <TextBox x:Name="TxtText" Width="200" />
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal">
+            <Label Content="Number" />
+            <TextBox x:Name="TxtNumber" Width="200" />
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" Margin="5 0 0 0">
+            <TextBlock Text="Date"
+                   FontSize="14"
+                   Foreground="#FF1E3A8A"/>
+            <DatePicker x:Name="dpDate"
+                    Margin="5 0 0 0"
+                    SelectedDateFormat="Short"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal">
+            <Label Content="Time" />
+            <TextBox x:Name="TxtTime" Width="200" />
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal">
+            <Label Content="Candidate" />
+            <ComboBox x:Name="CbxCandidate"
+                  Width="200"
+                  SelectedValuePath="Id"
+                  DisplayMemberPath="Name"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal">
+            <Label Content="IsActiveCheck" />
+            <CheckBox x:Name="ChkIsActive"
+                  Margin="10 0 0 0"
+                  VerticalAlignment="Center"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal">
+            <Label Content="IsActiveSelectInteger" />
+            <ComboBox x:Name="CbxIsActiveInteger"
+                  Width="120"
+                  Margin="10 0 0 0">
+                <ComboBoxItem Content="True" Tag="1"/>
+                <ComboBoxItem Content="False" Tag="0"/>
+            </ComboBox>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal">
+            <Label Content="IsActiveSelectBool" />
+            <ComboBox x:Name="CbxIsActiveBool"
+                  Width="120"
+                  Margin="10 0 0 0">
+                <ComboBoxItem Content="True" Tag="true"/>
+                <ComboBoxItem Content="False" Tag="false"/>
+            </ComboBox>
+        </StackPanel>
+
+        <!-- Button -->
+        <Button x:Name="Btn"
+            Content="Test"
+            Click="Btn_Click"/>
+
+    </StackPanel>
+
+
+</Window>

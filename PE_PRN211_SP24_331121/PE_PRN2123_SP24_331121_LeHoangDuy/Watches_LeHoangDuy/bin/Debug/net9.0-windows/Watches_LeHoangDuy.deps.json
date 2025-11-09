@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Watches_LeHoangDuy/1.0.0": {
+        "runtime": {
+          "Watches_LeHoangDuy.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Watches_LeHoangDuy/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

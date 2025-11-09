@@ -1,0 +1,54 @@
+﻿<Window x:Class="JLPTMockTestManagement_SE192427.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:JLPTMockTestManagement_SE192427"
+        mc:Ignorable="d"
+        FontFamily="Arial"
+        FontSize="24"
+        Background="#FFBAE6FD"
+        WindowStartupLocation="CenterScreen"
+        Title="LoginWindow" Height="400" Width="700">
+
+    <Window.Resources>
+
+        <Style TargetType="Label">
+            <Setter Property="FontFamily" Value="Arial" />
+            <Setter Property="FontSize" Value="26" />
+            <Setter Property="Foreground" Value="#FF1E3A8A" />
+        </Style>
+
+        <Style TargetType="TextBox">
+            <Setter Property="Height" Value="34" />
+            <Setter Property="Background" Value="#FFF0F9FF" />
+        </Style>
+
+        <Style TargetType="PasswordBox">
+            <Setter Property="Height" Value="34" />
+            <Setter Property="Background" Value="#FFF0F9FF" />
+        </Style>
+
+        <Style TargetType="Button">
+            <Setter Property="Padding" Value="10" />
+            <Setter Property="Background" Value="#FF06B6D4" />
+            <Setter Property="Foreground" Value="#FFFFFFFF" />
+        </Style>
+    </Window.Resources>
+
+    <StackPanel>
+
+        <StackPanel>
+            <TextBlock Text="Email" />
+            <TextBox x:Name="TxtEmail" Text="manager@jlpt.com" />
+        </StackPanel>
+
+        <StackPanel>
+            <TextBlock Text="Password" />
+            <PasswordBox x:Name="TxtPassword" Password="@1" />
+        </StackPanel>
+
+        <Button x:Name="BtnLogin" Content="Login" Click="btnLogin_Click" />
+    </StackPanel>
+
+</Window>

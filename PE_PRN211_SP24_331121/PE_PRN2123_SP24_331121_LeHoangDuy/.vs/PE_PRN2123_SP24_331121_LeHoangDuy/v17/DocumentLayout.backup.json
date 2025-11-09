@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\SourcePE\\PE_PRN211_SP24_331121\\PE_PRN2123_SP24_331121_LeHoangDuy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F91D9A1-A714-4EE6-831A-D750CB6D87B4}|Watches_LeHoangDuy\\Watches_LeHoangDuy.csproj|d:\\education\\fpt_education\\fptcn5\\prn212\\sourcepe\\pe_prn211_sp24_331121\\pe_prn2123_sp24_331121_lehoangduy\\watches_lehoangduy\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4F91D9A1-A714-4EE6-831A-D750CB6D87B4}|Watches_LeHoangDuy\\Watches_LeHoangDuy.csproj|solutionrelative:watches_lehoangduy\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F91D9A1-A714-4EE6-831A-D750CB6D87B4}|Watches_LeHoangDuy\\Watches_LeHoangDuy.csproj|d:\\education\\fpt_education\\fptcn5\\prn212\\sourcepe\\pe_prn211_sp24_331121\\pe_prn2123_sp24_331121_lehoangduy\\watches_lehoangduy\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F91D9A1-A714-4EE6-831A-D750CB6D87B4}|Watches_LeHoangDuy\\Watches_LeHoangDuy.csproj|solutionrelative:watches_lehoangduy\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{26341fe2-71dd-46fd-bb1b-2e51a92a0d64}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\SourcePE\\PE_PRN211_SP24_331121\\PE_PRN2123_SP24_331121_LeHoangDuy\\Watches_LeHoangDuy\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Watches_LeHoangDuy\\MainWindow.xaml",
+              "ToolTip": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\SourcePE\\PE_PRN211_SP24_331121\\PE_PRN2123_SP24_331121_LeHoangDuy\\Watches_LeHoangDuy\\MainWindow.xaml",
+              "RelativeToolTip": "Watches_LeHoangDuy\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-08T10:29:42.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\SourcePE\\PE_PRN211_SP24_331121\\PE_PRN2123_SP24_331121_LeHoangDuy\\Watches_LeHoangDuy\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Watches_LeHoangDuy\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Education\\FPT_EDUCATION\\FPTCN5\\PRN212\\SourcePE\\PE_PRN211_SP24_331121\\PE_PRN2123_SP24_331121_LeHoangDuy\\Watches_LeHoangDuy\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Watches_LeHoangDuy\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:29:40.187Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

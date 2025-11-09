@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Watches_LeHoangDuy", "Watches_LeHoangDuy\Watches_LeHoangDuy.csproj", "{4F91D9A1-A714-4EE6-831A-D750CB6D87B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "BLL\BLL.csproj", "{EF6F978C-5050-4824-8DE9-C016D83377DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{26D491CC-F57D-4754-ADAB-6E24EC25017F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4F91D9A1-A714-4EE6-831A-D750CB6D87B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F91D9A1-A714-4EE6-831A-D750CB6D87B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F91D9A1-A714-4EE6-831A-D750CB6D87B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F91D9A1-A714-4EE6-831A-D750CB6D87B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF6F978C-5050-4824-8DE9-C016D83377DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF6F978C-5050-4824-8DE9-C016D83377DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF6F978C-5050-4824-8DE9-C016D83377DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF6F978C-5050-4824-8DE9-C016D83377DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26D491CC-F57D-4754-ADAB-6E24EC25017F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26D491CC-F57D-4754-ADAB-6E24EC25017F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26D491CC-F57D-4754-ADAB-6E24EC25017F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26D491CC-F57D-4754-ADAB-6E24EC25017F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C1B843FA-536A-4342-A07B-32954468D86E}
+	EndGlobalSection
+EndGlobal

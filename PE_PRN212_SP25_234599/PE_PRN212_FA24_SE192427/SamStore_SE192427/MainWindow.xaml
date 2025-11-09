@@ -1,0 +1,113 @@
+﻿<Window x:Class="SamStore_SE192427.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SamStore_SE192427"
+        mc:Ignorable="d"
+        FontFamily="Arial"
+        FontSize="13"
+        Background="#EDD5D3"
+        WindowStartupLocation="CenterScreen"
+        Loaded="Window_Loaded"
+        Title="PE07072024" Height="600" Width="800">
+
+
+    <Window.Resources>
+        <Style TargetType="Label">
+            <Setter Property="FontFamily" Value="Tahoma" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="Foreground" Value="#FF6B705C" />
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="Height" Value="14" />
+            <Setter Property="TextAlignment" Value="Left" />
+            <Setter Property="Foreground" Value="Blue" />
+        </Style>
+        <Style TargetType="Button">
+            <Setter Property="Padding" Value="5" />
+            <Setter Property="Background" Value="#FFB38B82" />
+            <Setter Property="Foreground" Value="#FFFFFFFF" />
+        </Style>
+    </Window.Resources>
+
+    <StackPanel>
+
+        <!-- Search -->
+        <StackPanel Orientation="Horizontal">
+            <TextBox x:Name="TxtSearch" Width="200" />
+            <Button x:Name="BtnSearch" Content="Search" Click="BtnSearch_Click" />
+        </StackPanel>
+
+        <!-- DataGrid -->
+        <DataGrid x:Name="DgPreOrder"
+          AutoGenerateColumns="False"
+          CanUserAddRows="False" SelectionChanged="DgPreOrder_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="PreOrder Id" Width="80" Binding="{Binding PreOrderId}" />
+                <DataGridTextColumn Header="PreOrder No" Width="100" Binding="{Binding PreOrderNo}" />
+                <DataGridTextColumn Header="Deposit Amount" Width="100" Binding="{Binding DepositAmount}" />
+                <DataGridTextColumn Header="Total Amount" Width="100" Binding="{Binding TotalAmount}" />
+                <DataGridTextColumn Header="Customer Name" Width="100" Binding="{Binding CustomerName}" />
+                <DataGridTextColumn Header="Customer Address" Width="*" Binding="{Binding CustomerAddress}" />
+                <DataGridTextColumn Header="Customer Phone" Width="*" Binding="{Binding CustomerPhone}" />
+                <DataGridTextColumn Header="Status" Width="100" Binding="{Binding Status}" />
+                <DataGridTextColumn Header="Created At" Width="150" Binding="{Binding CreatedAt}" />
+                <DataGridTextColumn Header="Updated At" Width="150" Binding="{Binding UpdatedAt}" />
+                <DataGridTextColumn Header="Product" Width="*" Binding="{Binding Product.ProductName}" />
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Form Fields -->
+        <StackPanel Orientation="Horizontal">
+            <Label Content="PreOrder No" />
+            <TextBox x:Name="txtNo" Width="200" />
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal">
+            <Label Content="Deposit Amount" />
+            <TextBox x:Name="TxtDepositAmount" Width="200" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal">
+            <Label Content="Total Amount" />
+            <TextBox x:Name="TxtTotalAmount" Width="200" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal">
+            <Label Content="Customer Name" />
+            <TextBox x:Name="TxtCustomerName" Width="200" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal">
+            <Label Content="Customer Phone" />
+            <TextBox x:Name="TxtCustomerPhone" Width="200" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal">
+            <Label Content="Customer Address" />
+            <TextBox x:Name="TxtCustomerAddress" Width="200" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal">
+            <Label Content="Status" />
+            <TextBox x:Name="TxtStatus" Width="200" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal">
+            <TextBlock Text="Created At" />
+            <DatePicker x:Name="DpCreatedAt" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal">
+            <TextBlock Text="Updated At" />
+            <DatePicker x:Name="DpUpdatedAt" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal">
+            <Label Content="Product" />
+            <ComboBox x:Name="cbxProduct"
+              Width="200"
+              SelectedValuePath="ProductId"
+              DisplayMemberPath="ProductName" />
+        </StackPanel>
+
+        <!-- Button -->
+        <Button x:Name="BtnCreate" Content="Create"  Click="BtnCreate_Click"/>
+        <Button x:Name="BtnUpdate" Content="Update" Click="BtnUpdate_Click"/>
+        <Button x:Name="BtnDelete" Content="Delete" Click="BtnDelete_Click"/>
+    </StackPanel>
+
+</Window>
